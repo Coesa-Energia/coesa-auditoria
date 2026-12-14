@@ -11,7 +11,7 @@ const checker = fileURLToPath(new URL("./check-comments.mjs", import.meta.url));
 test("comment lint accepts code and tool directives, then rejects real comments", () => {
   const cwd = mkdtempSync(join(tmpdir(), "coesa-comment-lint-"));
   const write = (file, source) => writeFileSync(join(cwd, file), source);
-  const check = () => spawnSync(process.execPath, [checker], { cwd, encoding: "utf8" });
+  const check = (strict = "1") => spawnSync(process.execPath, [checker], { cwd, encoding: "utf8", env: { ...process.env, COMMENT_LINT_STRICT: strict } });
 
   try {
     execFileSync("git", ["init", "-q"], { cwd });
@@ -38,6 +38,10 @@ test("comment lint accepts code and tool directives, then rejects real comments"
     for (const file of ["invalid.tsx", "invalid.css", "invalid.json", "invalid.sh", "invalid.yml", "invalid-shebang.yml", ".gitignore"]) {
       assert.match(result.stderr, new RegExp(`${file.replace(".", "\\.")}:`));
     }
+    const warned = check("");
+    assert.equal(warned.status, 0);
+    assert.match(warned.stdout, /^::warning title=/m);
+    assert.match(warned.stderr, /invalid\.tsx:/);
   } finally {
     rmSync(cwd, { recursive: true, force: true });
   }
