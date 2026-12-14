@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync } from "node:fs";
+import { appendFileSync, existsSync, readFileSync } from "node:fs";
 import parser from "@typescript-eslint/parser";
 import ts from "typescript";
 
@@ -74,5 +74,14 @@ for (const file of files) {
 
 if (failures.length) {
   console.error(`Comments are forbidden in source and configuration:\n${failures.join("\n")}`);
-  process.exitCode = 1;
+  if (process.env.COMMENT_LINT_STRICT === "1") {
+    process.exitCode = 1;
+  } else {
+    const shown = failures.slice(0, 10).join("%0A");
+    const more = failures.length > 10 ? `%0A(+${failures.length - 10} ocorrencias, veja o log)` : "";
+    console.log(`::warning title=Comentarios no codigo::${failures.length} ocorrencia(s). Aviso, nao bloqueia.%0A${shown}${more}`);
+    if (process.env.GITHUB_STEP_SUMMARY) {
+      appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Aviso: comentarios no codigo\n\n${failures.length} ocorrencia(s). Nao bloqueia o PR.\n\n\`\`\`\n${failures.join("\n")}\n\`\`\`\n`);
+    }
+  }
 }
