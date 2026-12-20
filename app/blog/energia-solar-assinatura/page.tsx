@@ -111,17 +111,15 @@ export default function EnergiaAssinaturaPage() {
             </h2>
             <p>
               A economia varia conforme a distribuidora, a tarifa de energia local
-              e a quantidade de créditos alocados. Em média, os consumidores que
-              adotam energia solar por assinatura reduzem entre 20% e 30% no valor
-              da conta de energia elétrica.
+              e a quantidade de créditos alocados. Na COESA, o desconto é de até
+              20% sobre a energia compensada.
             </p>
             <p>
               É importante entender que a economia não é sobre 100% da conta.
               Existem cobranças na fatura de energia que não são compensadas pelos
               créditos solares — como a Taxa de Iluminação Pública (CIP), o custo
               de disponibilidade (taxa mínima mensal) e alguns encargos setoriais.
-              Mesmo assim, para a maioria dos consumidores, a redução é expressiva
-              e imediata.
+              Por isso, o valor exato depende do seu consumo e da sua fatura.
             </p>
 
             <BlogCta />

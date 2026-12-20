@@ -62,7 +62,7 @@ const posts = [
   },
   {
     slug: "reduzir-conta-energia-empresa",
-    title: "Como Reduzir a Conta de Energia da Sua Empresa em até 30%",
+    title: "Como Reduzir a Conta de Energia da Sua Empresa",
     description:
       "Estratégias práticas e legais para empresas reduzirem o custo com energia elétrica, desde a revisão tarifária até o uso de geração distribuída.",
     category: "Empresas",
