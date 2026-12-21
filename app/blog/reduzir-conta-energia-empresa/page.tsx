@@ -4,14 +4,14 @@ import { Footer } from "@/components/footer";
 import { BlogCta } from "@/components/blog-cta";
 
 export const metadata: Metadata = {
-  title: "Como Reduzir a Conta de Energia da Sua Empresa em até 30% | COESA",
+  title: "Como Reduzir a Conta de Energia da Sua Empresa | COESA",
   description:
     "Estratégias práticas e legais para empresas reduzirem o custo com energia elétrica, desde a revisão tarifária até o uso de geração distribuída.",
   alternates: {
     canonical: "https://auditoria.coesasolar.com.br/blog/reduzir-conta-energia-empresa",
   },
   openGraph: {
-    title: "Como Reduzir a Conta de Energia da Sua Empresa em até 30%",
+    title: "Como Reduzir a Conta de Energia da Sua Empresa",
     description:
       "Estratégias práticas e legais para empresas reduzirem o custo com energia elétrica, desde a revisão tarifária até o uso de geração distribuída.",
     url: "https://auditoria.coesasolar.com.br/blog/reduzir-conta-energia-empresa",
@@ -23,7 +23,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://auditoria.coesasolar.com.br/blog/reduzir-conta-energia-empresa#article",
-  headline: "Como Reduzir a Conta de Energia da Sua Empresa em até 30%",
+  headline: "Como Reduzir a Conta de Energia da Sua Empresa",
   description:
     "Estratégias práticas e legais para empresas reduzirem o custo com energia elétrica, desde a revisão tarifária até o uso de geração distribuída.",
   url: "https://auditoria.coesasolar.com.br/blog/reduzir-conta-energia-empresa",
@@ -59,7 +59,7 @@ export default function ReduzirEmpresaPage() {
               className="text-3xl md:text-4xl lg:text-5xl font-medium mb-6 leading-tight"
               style={{ fontFamily: "Arial, Helvetica, sans-serif" }}
             >
-              Como Reduzir a Conta de Energia da Sua Empresa em até 30%
+              Como Reduzir a Conta de Energia da Sua Empresa
             </h1>
             <p className="text-lg text-white/60 leading-relaxed">
               Para muitas empresas, a energia elétrica é o segundo ou terceiro
@@ -159,9 +159,9 @@ export default function ReduzirEmpresaPage() {
             <p>
               Para empresas, a assinatura pode ser configurada para cobrir
               múltiplas unidades consumidoras — lojas, filiais, depósitos — com
-              um único contrato. A economia média é de 20% a 30% no valor das
-              faturas, sem necessidade de obras, sem imobilização de capital e
-              sem interrupção das operações.
+              um único contrato. Na COESA, o desconto é de até 20% sobre a
+              energia compensada, sem necessidade de obras, sem imobilização de
+              capital e sem interrupção das operações.
             </p>
 
             <h2 className="text-2xl font-medium text-white mt-10 mb-4" style={{ fontFamily: "Arial, Helvetica, sans-serif" }}>
